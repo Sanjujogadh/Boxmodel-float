@@ -1,0 +1,19 @@
+.boxleft{
+    width:48%;
+    height:250px;
+    border: solid black;
+    background-image: url("sunrise.jpeg");
+    background-size: cover;
+    background-position: center;
+    float: left;
+}
+
+.boxright{
+    width:48%;
+    height:250px;
+    border: solid black;
+    background-image: url("climbing.jpg");
+    background-size: cover;
+    background-position: center;
+    float:right;
+}
